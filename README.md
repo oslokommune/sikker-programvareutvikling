@@ -1,3 +1,43 @@
-# sikker-programvareutvikling
+# Temaveileder for sikker programvareutvikling
 
-Dette er veldig "temporary work".
+Siden er foreløpig beskyttet, og man vil derfor se en redirect fra sidens adresse:
+
+http://oslokommune.github.io/sikker-programvareutvikling/
+
+Dette vil endre seg når vi gjør siden eksternt tilgjengelig. 
+
+## Standard oppsett av GitHub Pages
+
+Siden er satt opp som standard GitHub Page med Jekyll: 
+
+https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll
+
+    jekyll new --skip-bundle .
+
+    bundle install
+
+## Oppsett på lokal maskin
+
+### Oppsett på mac
+
+https://jekyllrb.com/docs/installation/macos/
+
+Installere Ruby:
+
+    brew install chruby ruby-install
+
+    ruby-install ruby 3.4.1
+
+Konfigurere Zsh:
+
+    echo "source $(brew --prefix)/opt/chruby/share/chruby/chruby.sh" >> ~/.zshrc
+    echo "source $(brew --prefix)/opt/chruby/share/chruby/auto.sh" >> ~/.zshrc
+    echo "chruby ruby-3.4.1" >> ~/.zshrc
+
+Sjekke installasjonen:
+
+    ruby -v
+
+Installere Jekyll:
+
+    gem install jekyll
