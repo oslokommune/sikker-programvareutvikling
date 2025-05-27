@@ -16,6 +16,16 @@ https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/crea
 
     bundle install
 
+## Teste siden lokalt
+
+Start opp siden lokalt:
+
+    bundle exec jekyll serve
+
+Finn siden på følgende adresse:
+
+http://127.0.0.1:4000/
+
 ## Oppsett på lokal maskin
 
 ### Oppsett på mac
