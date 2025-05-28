@@ -16,6 +16,14 @@ https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/crea
 
     bundle install
 
+Jekyll-themes som støttes av GitHub Pages
+
+https://pages.github.com/themes/
+
+Tester foreløpig ut Cayman:
+
+https://github.com/pages-themes/cayman
+
 ## Teste siden lokalt
 
 Start opp siden lokalt:
