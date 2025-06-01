@@ -1,0 +1,49 @@
+site_name: Sikker programvareutvikling i Oslo kommune
+
+nav:
+  - Hjem: index.md
+  - Oppgaver: oppgaver.md
+  - Sikker utvikling:
+    - sikker-utvikling/index.md
+    - Hva er sikker programvareutvikling?: hva-er-sikker-programvareutvikling.md
+    - Hva er DevOps?: hva-er-devops.md
+    - Roller i programvareutvikling: roller-i-programvareutvikling.md
+  - Faser:
+    - Planlegge: faser/planlegge.md
+    - Programmere: faser/programmere.md
+    - Bygge: faser/bygge.md
+    - Teste: faser/teste.md
+    - Utrulle: faser/utrulle.md
+    - Drifte: faser/drifte.md
+    - Overvåke: faser/overvake.md
+    - Avvikle: faser/avvikle.md
+
+
+theme:
+  name: material
+  logo: assets/images/oslo_kommune_logo.svg
+  favicon: assets/images/oslo_kommune_logo.png
+  palette:
+    - scheme: oslo-light
+  features:
+    - navigation.footer
+    - navigation.instant
+    - search.share
+    - search.suggest
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/oslokommune/sikker-programvareutvikling
+
+extra_css:
+  - assets/stylesheets/css/extra.css
+
+plugins:
+  - search:
+      lang:
+        - 'en'
+        - 'no'
+
+markdown_extensions:
+  - tables
