@@ -120,6 +120,3 @@ I avviklingsfasen sikres det at programvaren fjernes fra drift på en sikker og 
 | Arkivering & dataoverføring  | K          | **H**    | U        | U        |
 | Sletting & teknisk sanering  | I          | K        | **H**    | U        |
 | Fjerning av tilganger        | I          | K        | **H**    | U        |
-
-
-1. Akseptabelt risikonivå er fastsatt for løsningen, slik at beslutninger om sikkerhetstiltak kan forankres og prioriteres ut fra virksomhetens risikotoleranse.
