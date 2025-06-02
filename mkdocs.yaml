@@ -4,7 +4,6 @@ nav:
   - Hjem: index.md
   - Oppgaver: oppgaver.md
   - Sikker utvikling:
-    - sikker-utvikling/index.md
     - Hva er sikker programvareutvikling?: hva-er-sikker-programvareutvikling.md
     - Hva er DevOps?: hva-er-devops.md
     - Roller i programvareutvikling: roller-i-programvareutvikling.md
