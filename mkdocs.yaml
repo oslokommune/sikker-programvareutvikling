@@ -4,9 +4,9 @@ nav:
   - Hjem: index.md
   - Oppgaver: oppgaver.md
   - Sikker utvikling:
-    - Hva er sikker programvareutvikling?: hva-er-sikker-programvareutvikling.md
-    - Hva er DevOps?: hva-er-devops.md
-    - Roller i programvareutvikling: roller-i-programvareutvikling.md
+    - Hva er sikker programvareutvikling?: sikker-utvikling/hva-er-sikker-programvareutvikling.md
+    - Hva er DevOps?: sikker-utvikling/hva-er-devops.md
+    - Roller i programvareutvikling: sikker-utvikling/roller-i-programvareutvikling.md
   - Faser:
     - Planlegge: faser/planlegge.md
     - Programmere: faser/programmere.md
@@ -46,3 +46,8 @@ plugins:
 
 markdown_extensions:
   - tables
+  - abbr
+  - admonition
+  - attr_list
+  - pymdownx.superfences
+  - pymdownx.details
