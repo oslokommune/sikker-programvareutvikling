@@ -22,6 +22,10 @@ http://127.0.0.1:8000/
 
 ## Oppsett på lokal maskin
 
+### Installer med `brew`
+
+    brew install mkdocs-material
+
 ### Installer med `pip`
 
 https://squidfunk.github.io/mkdocs-material/getting-started/
