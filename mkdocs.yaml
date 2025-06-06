@@ -20,6 +20,7 @@ nav:
 
 theme:
   name: material
+  language: nb
   logo: assets/images/oslo_kommune_logo.svg
   favicon: assets/images/favicon.ico
   palette:
@@ -41,7 +42,6 @@ extra_css:
 plugins:
   - search:
       lang:
-        - 'en'
         - 'no'
 
 markdown_extensions:
