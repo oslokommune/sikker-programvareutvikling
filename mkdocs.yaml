@@ -21,7 +21,7 @@ nav:
 theme:
   name: material
   logo: assets/images/oslo_kommune_logo.svg
-  favicon: assets/images/oslo_kommune_logo.png
+  favicon: assets/images/favicon.ico
   palette:
     - scheme: oslo-light
   features:
