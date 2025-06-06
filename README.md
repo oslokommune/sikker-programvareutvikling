@@ -8,8 +8,7 @@ Dette vil endre seg når vi gjør siden eksternt tilgjengelig.
 
 ## GitHub Pages og Material for MkDocs
 
-Siden brukerGitHub Page med [Material for mkdocs](https://squidfunk.github.io/mkdocs-material/)
-
+Siden bruker GitHub Page med [Material for mkdocs](https://squidfunk.github.io/mkdocs-material/).
 
 ## Teste siden lokalt
 
