@@ -1,4 +1,7 @@
-/* 1. FONT: Oslo Sans */
+/****************************************************************/
+/* FONT: Oslo Sans                                              */
+/****************************************************************/
+
 @font-face {
   font-family: 'Oslo Sans';
   src: url('../fonts/OsloSans-Regular.woff2') format('woff2'),
@@ -6,6 +9,7 @@
   font-weight: normal;
   font-style: normal;
 }
+
 @font-face {
   font-family: 'Oslo Sans';
   src: url('../fonts/OsloSans-Bold.woff2') format('woff2'),
@@ -14,7 +18,10 @@
   font-style: normal;
 }
 
-/* 2. COLOR VARIABLES from designmanual.oslo.kommune.no */
+/****************************************************************/
+/* COLOR VARIABLES from designmanual.oslo.kommune.no            */
+/****************************************************************/
+
 :root {
   --oslo-blue:                  #6FE9FF;
   --oslo-blue-dark:             #2A2859;
@@ -36,7 +43,10 @@
   --oslo-white:                 #FFFFFF;
 }
 
-/* 3. OSLO LIGHT COLOR SCHEME */
+/****************************************************************/
+/* OSLO LIGHT COLOR SCHEME                                      */
+/****************************************************************/
+
 [data-md-color-scheme="oslo-light"] {
   --md-primary-fg-color:      var(--oslo-blue-dark--lighter);
   --md-primary-bg-color:      var(--oslo-blue-dark);
@@ -47,42 +57,54 @@
   --md-footer-bg-color--dark: var(--oslo-blue-dark);
 }
 
-/* 4. BASE TYPOGRAPHY */
+/****************************************************************/
+/* BASE TYPOGRAPHY                                              */
+/****************************************************************/
+
 body, h1, h2, h3, h4, h5, h6,
 .md-header, .md-header__title,
 .md-tabs__link {
   font-family: 'Oslo Sans', Arial, sans-serif !important;
 }
+
 body {
   font-size: 1.1em;
 }
+
 h1, .stor-overskrift { font-size: 2em; }
 h2, .mellomstor-overskrift { font-size: 1.5em; }
 h3, .liten-overskrift { font-size: 1.1em; }
 .stor-tekst { font-size: 1.3em; }
 .liten-tekst { font-size: 0.9em; }
 
-/* 5. FLEXIBLE BOXES */
+/****************************************************************/
+/* FLEXIBLE BOXES                                               */
+/****************************************************************/
+
 .flex-bokser {
   display: flex;
   gap: 2em;
   flex-wrap: wrap;
 }
+
 @media (max-width: 900px) {
   .flex-bokser { flex-direction: column; }
 }
+
 .bakgrunn-boks-1 {
   background-color: var(--oslo-beige-dark);
   padding: 1em;
   border-radius: 6px;
   margin-bottom: 2em;
 }
+
 .bakgrunn-boks-2 {
   background-color: var(--oslo-beige-light);
   padding: 1em;
   border-radius: 6px;
   flex: 1;
 }
+
 .bakgrunn-boks-3 {
   background-color: var(--oslo-green-dark);
   color: #fff;
@@ -91,7 +113,10 @@ h3, .liten-overskrift { font-size: 1.1em; }
   flex: 1;
 }
 
-/* 6. HEADER + NAV STYLES */
+/****************************************************************/
+/* HEADER + NAV STYLES                                          */
+/****************************************************************/
+
 [data-md-color-scheme="oslo-light"] .md-header {
   background-color: #fff;
   color: var(--oslo-blue-dark);
@@ -114,15 +139,18 @@ h3, .liten-overskrift { font-size: 1.1em; }
   letter-spacing: 0.005em;
   margin-left: 0.2em;
 }
+
 .md-tabs {
   background-color: var(--oslo-white);
   border-bottom: 1px solid #f2f2f2;
 }
+
 .md-tabs__link {
   font-size: 1.45em;
   font-weight: 400;
   margin-top: 0.2em;
 }
+
 .md-tabs__item--active .md-tabs__link,
 .md-nav__link--active {
   color: #1bc2e6;
@@ -130,7 +158,10 @@ h3, .liten-overskrift { font-size: 1.1em; }
   border-bottom: 3px solid #1bc2e6;
 }
 
-/* 7. HEADINGS AND LINKS */
+/****************************************************************/
+/* HEADINGS AND LINKS                                           */
+/****************************************************************/
+
 [data-md-color-scheme="oslo-light"] .md-typeset h1,
 [data-md-color-scheme="oslo-light"] .md-typeset h2,
 [data-md-color-scheme="oslo-light"] .md-typeset h3 {
