@@ -30,4 +30,4 @@ http://127.0.0.1:8000/
 
 https://squidfunk.github.io/mkdocs-material/getting-started/
 
-`pip install mkdocs-material`
+    pip install mkdocs-material
