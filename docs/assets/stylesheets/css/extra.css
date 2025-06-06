@@ -198,3 +198,15 @@ h3, .liten-overskrift { font-size: 1.1em; }
   opacity: 1;
   color: var(--oslo-green-dark--lighter);
 }
+
+/****************************************************************/
+/* HUKI Tables                                                  */
+/****************************************************************/
+
+.md-typeset__table {
+  width: 100%;
+}
+
+.md-typeset__table table thead tr th:first-child {
+  width: 100%;
+}
