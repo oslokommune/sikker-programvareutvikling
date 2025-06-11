@@ -2,13 +2,7 @@
 
 I planleggingsfasen identifiseres sikkerhetskrav, risiko vurderes, og kost-nyttevurderinger av sikkerhetstiltak gjennomføres. Dette sikrer at sikkerhet integreres fra start og at tiltakene er både effektive og kostnadsmessig forsvarlige. Systemeier vurderer risiko opp mot kostnader for å finne en balansert løsning. Resultatet er en plan som legger til rette for trygg utvikling og effektiv ressursbruk. Oppgavene nedenfor støtter dette målet.
 
-<colgroup>
-  <col style="width:auto">
-  <col style="width:4ch">
-  <col style="width:4ch">
-  <col style="width:4ch">
-  <col style="width:4ch">
-</colgroup>
+<div class="special_table"></div>
 
 | Oppgave                                                                                                                                                                                                                                                                      | Systemeier  | Teamlead  |  Techlead  | Utvikler |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------:|:---------:|:----------:|:--------:|
