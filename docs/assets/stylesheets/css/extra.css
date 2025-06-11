@@ -200,13 +200,49 @@ h3, .liten-overskrift { font-size: 1.1em; }
 }
 
 /****************************************************************/
-/* HUKI Tables                                                  */
+/* RACI Tables                                                  */
 /****************************************************************/
 
-.md-typeset__table {
+/* Full width for RACI tables + max width for description. Need to add a custom selector to not */
+/* match the other markdown tables.                                                             */
+div.raci_table + .md-typeset__scrollwrap .md-typeset__table {
+  width: 100%;
+}
+div.raci_table + .md-typeset__scrollwrap .md-typeset__table table thead tr th:first-child {
   width: 100%;
 }
 
-.md-typeset__table table thead tr th:first-child {
-  width: 100%;
+/* Remove icon for the summary box */
+.md-typeset summary:before {
+  display: none;
+}
+
+/* Remove border and background for the details/summary box */
+.md-typeset table:not([class]) td>:last-child,.md-typeset table:not([class]) th>:last-child {
+  background-color: transparent;
+  border-width: 0;
+}
+.md-typeset summary:last-child {
+  background-color: transparent;
+}
+.md-typeset details, .md-typeset details:focus-within {
+  box-shadow: none;
+}
+
+/* Remove padding for the details/summary box to align with regular text */
+[dir=ltr] .md-typeset summary {
+  padding-left: 0.6rem;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.md-typeset .admonition,.md-typeset details {
+  padding-left: 0;
+}
+
+/* Move the open/close icon since box padding is removed */
+.md-typeset summary:after {
+  top: 0;
+}
+[dir=ltr] .md-typeset summary:after {
+  right: 0;
 }
