@@ -141,7 +141,7 @@ h3, .liten-overskrift { font-size: 1.1em; }
 }
 
 .md-nav__title {
-  display: none !important;
+  display: none;
 }
 
 .md-tabs {
