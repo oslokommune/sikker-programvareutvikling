@@ -2,20 +2,9 @@ site_name: Sikker programvareutvikling i Oslo kommune
 
 nav:
   - Hjem: index.md
+  - Om temaveilederen: om-temaveilederen.md
+  - Sikker programvareutvikling: sikker-programvareutvikling.md
   - Oppgaver: oppgaver.md
-  - Sikker utvikling:
-    - Hva er sikker programvareutvikling?: sikker-utvikling/hva-er-sikker-programvareutvikling.md
-    - Hva er DevOps?: sikker-utvikling/hva-er-devops.md
-    - Roller i programvareutvikling: sikker-utvikling/roller-i-programvareutvikling.md
-  - Faser:
-    - Planlegge: faser/planlegge.md
-    - Programmere: faser/programmere.md
-    - Bygge: faser/bygge.md
-    - Teste: faser/teste.md
-    - Utrulle: faser/utrulle.md
-    - Drifte: faser/drifte.md
-    - Overvåke: faser/overvake.md
-    - Avvikle: faser/avvikle.md
 
 
 theme:
@@ -26,7 +15,6 @@ theme:
   palette:
     - scheme: oslo-light
   features:
-    - navigation.footer
     - navigation.instant
     - search.share
     - search.suggest

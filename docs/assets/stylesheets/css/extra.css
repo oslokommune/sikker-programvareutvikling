@@ -140,6 +140,10 @@ h3, .liten-overskrift { font-size: 1.1em; }
   margin-left: 0.2em;
 }
 
+.md-nav__title {
+  display: none;
+}
+
 .md-tabs {
   background-color: var(--oslo-white);
   border-bottom: 1px solid #f2f2f2;
