@@ -32,7 +32,7 @@ Videre gjør systemovervåkning og varsling i sanntid det mulig å identifisere 
 DevOps er en tilnærming til programvareutvikling og IT-drift som fremmer samarbeid ved å slå sammen utvikling (Dev) og drift (Ops) i samme team. 
 Målet er å forbedre hastighet, effektivitet og kvalitet på leveranser av programvare ved å bryte ned siloene mellom programvareutvikling og -drift.
 
-![DevOps-figur](/assets/images/DevOpsfigur.png)
+![DevOps-figur](./assets/images/DevOpsfigur.png)
 
 I en DevOps-kultur jobber ressurser med utviklings- og driftskompetanse tett sammen gjennom hele programvarelivssyklusen, 
 fra planlegging og utvikling til testing, distribusjon, drift og vedlikehold.
