@@ -1,4 +1,5 @@
 # Oppgaver i sikker programvareutvikling
+
 Dette kapitlet beskriver de ulike fasene i utviklings- og driftsprosessen, og hvilke oppgaver som bidrar til at informasjonssikkerhet er en integrert del av programvareutviklingen. 
 Hver enkelt fase med de tilhørende oppgavene kan leses som frittstående kapitler.
 
@@ -10,7 +11,7 @@ Hver enkelt fase med de tilhørende oppgavene kan leses som frittstående kapitl
 
 I planleggingsfasen identifiseres sikkerhetskrav, risiko vurderes, og kost-nyttevurderinger av sikkerhetstiltak gjennomføres. Dette sikrer at sikkerhet integreres fra start og at tiltakene er både effektive og kostnadsmessig forsvarlige. Systemeier vurderer risiko opp mot kostnader for å finne en balansert løsning. Resultatet er en plan som legger til rette for trygg utvikling og effektiv ressursbruk. Oppgavene nedenfor støtter dette målet.
 
-<div class="special_table"></div>
+<div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                                                         | Systemeier  | Teamlead |  Techlead  | Utvikler |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------:|:--------:|:----------:|:--------:|
@@ -31,6 +32,8 @@ I planleggingsfasen identifiseres sikkerhetskrav, risiko vurderes, og kost-nytte
 I programmeringsfasen utvikles kildekode som følger beste sikkerhetspraksis og som avdekker og utbedrer sårbarheter så tidlig som mulig.
 Alle i utviklingsteamet har et ansvar for i fellesskap å sikre at det som programmeres følger avtalte standarder for sikkerhet og holder seg oppdatert på trusler og sårbarheter. Dette krever at det settes av nok tid til dette arbeidet og at det ses på som en integrert og helt nødvendig del av utviklingsarbeidet. De andre rollene i teamet skal støtte og legge til rette for at programmererne kan gjennomføre sikker utvikling.
 
+<div class="raci_table"></div>
+
 | Oppgave                             | Systemeier | Teamlead | Techlead | Utvikler |
 |-------------------------------------|------------|----------|----------|----------|
 | Kompetanse                          |            | **H**    | KU       | U        |
@@ -47,6 +50,8 @@ Alle i utviklingsteamet har et ansvar for i fellesskap å sikre at det som progr
 
 I byggefasen omdannes kildekode til kjørbar og sikker programvare, der sårbarheter håndteres tidlig. Byggefasen automatiserer sikkerhetstesting og sårbarhetsskanning for å sikre at programvaren oppfyller alle sikkerhetskrav før videre testing og distribusjon. Gjennom kontinuerlig systemovervåkning av sikkerhetstester sørger byggefasen for en stabil og sikker applikasjon som er klar til neste steg.
 
+<div class="raci_table"></div>
+
 | Oppgave                                                                                                                                                                                                                                        | Systemeier | Teamlead | Techlead | Utvikler |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
 | <details><summary>Kompetanseheving i sikker utvikling</summary>Etablere kompetanse i å konfigurere automatiserte sikkerhetstester, sårbarhetsskanning og statisk kodeanalyse for å sikre korrekt bruk og tidlig håndtering av funn. </details> |            | **H**    | KU       | U        |
@@ -60,6 +65,8 @@ I byggefasen omdannes kildekode til kjørbar og sikker programvare, der sårbarh
 ## Teste programvare
 
 I testfasen identifiseres og håndteres sikkerhetsrisikoer før programvaren rulles ut. Her brukes avanserte tester som sårbarhetsskanninger, kodeanalyse og funksjonelle tester for å validere sikkerhet, ytelse og funksjonalitet. Testing verifiserer også at sikkerhetstiltak som kryptering og tilgangskontroller fungerer som forventet. Dette sikrer at programvaren er stabil og trygg, slik at eventuelle problemer kan utbedres før publisering.
+
+<div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                     | Systemeier | Teamlead | Techlead | Utvikler |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
@@ -75,6 +82,8 @@ I testfasen identifiseres og håndteres sikkerhetsrisikoer før programvaren rul
 
 I utrullingsfasen fremheves viktigheten av integrerte sikkerhetstiltak som signering for integritetsbekreftelse, autentisering for identitetskontroll og tilgangsbegrensning. Dette sikrer trygg overføring mellom utviklings-, test- og produksjonsmiljøer. Ved å kombinere grundig dokumentasjon, kontinuerlig overvåking og beredskap for hendelseshåndtering reduseres risikoen for feil og sikkerhetsproblemer.  
 
+<div class="raci_table"></div>
+
 | Oppgave        | Systemeier | Teamlead | Techlead | Utvikler |
 |----------------|------------|----------|----------|----------|
 | Rutiner        |            |          | **H**    | U        |
@@ -87,6 +96,8 @@ I utrullingsfasen fremheves viktigheten av integrerte sikkerhetstiltak som signe
 ## Drift
 
 I driftsfasen opprettholdes høy ytelse og sikkerhet mens systemene er i produksjon. Dette skaper et sikkert og stabilt miljø der applikasjonene alltid er tilgjengelige for sluttbrukere, og der trusler håndteres forebyggende. Ved å implementere automatiserte prosesser for overvåking, logging og oppdateringer identifiseres og håndteres potensielle trusler raskt og effektivt, uten forsinkelser som kan påvirke systemets stabilitet.   
+
+<div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                         | Systemeier | Teamlead | Techlead | Utvikler |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
@@ -103,6 +114,8 @@ I driftsfasen opprettholdes høy ytelse og sikkerhet mens systemene er i produks
 
 I systemovervåknings- og hendelseshåndteringsfasen sikres kontinuerlig beskyttelse, og uforutsette hendelser håndteres. Dette gjør det mulig å oppdage og håndtere sikkerhetstrusler og så raskt som mulig komme tilbake til en normal driftsituasjon. Kontinuerlig systemovervåkning vil hjelpe teamet med å finne avvik og sårbarheter tidlig. Fokus i denne fasen er forebyggende sikkerhet. Dette reduserer skade og gjør systemet mer robust.
 
+<div class="raci_table"></div>
+
 | Oppgave      | Systemeier | Teamlead | Techlead | Utvikler |
 |--------------|------------|----------|----------|----------|
 | Kompetanse   |            | **H**    | KU       | U        |
@@ -118,6 +131,8 @@ I systemovervåknings- og hendelseshåndteringsfasen sikres kontinuerlig beskytt
 ## Avvikle programvare
 
 I avviklingsfasen sikres det at programvaren fjernes fra drift på en sikker og kontrollert måte, der sensitiv informasjon håndteres forsvarlig og ressurser frigis trygt. I denne fasen er det viktig å gjennomføre sanering av data, deaktivere tilgang og dokumentere avvikling, for å redusere risiko for uautorisert tilgang eller dataeksponering etter at systemet er tatt ut av bruk.
+
+<div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                                     | Systemeier | Teamlead | Techlead | Utvikler |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
