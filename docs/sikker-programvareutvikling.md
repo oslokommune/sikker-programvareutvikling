@@ -1,4 +1,5 @@
 # Sikker programvareutvikling i Oslo kommune
+
 Sikkerhet må være en integrert del av utvikling og drift for å beskytte brukere og data. 
 Veilederen bygger på prinsippene for innebygd personvern (GDPR art. 25) og informasjonssikkerhet (GDPR art. 32), 
 som begge vektlegger tidlig planlegging og implementering av sikkerhetstiltak.
@@ -11,6 +12,7 @@ For eksempel kan bruk av sensitive data i testfasen kreve ny risikovurdering i p
 integritet og tilgjengelighet (GDPR art. 5.1.f). 
 
 ## Hva er sikker programvareutvikling? 
+
 Sikker programvareutvikling betyr å bygge inn sikkerhet fra start. Løsninger må altså oppfylle både funksjonelle krav og samtidig beskytte data.
 Det settes krav til dette av GDPR. Dette gjøres i artikkel 25 om innebygd personvern og artikkel 32 om tekniske og organisatoriske tiltakene for å hindre uautorisert tilgang og tap av data.
 Sikkerhet må være en del av hele prosessen, fra planlegging til drift.
@@ -18,6 +20,7 @@ Dette reduserer risikoen for sårbarheter og vellykkede angrep.
 Samtidig sikrer det robuste og pålitelige digitale tjenester som ivaretar brukernes tillit og oppfyller Oslo kommunes sikkerhetskrav. 
 
 ## Hvordan få til sikker programvareutvikling? 
+
 For å oppnå sikker programvareutvikling i Oslo kommune, må sikkerhet være en integrert del av hele utviklingsprosessen. 
 Alle i teamet, fra utviklere til ledere, bør ha grunnleggende sikkerhetskunnskap og følge beste praksis. 
 Regelmessig sikkerhetsopplæring og faglig kompetanseutvikling er avgjørende for å holde seg oppdatert. 
@@ -29,6 +32,7 @@ Samarbeid mellom beslutningstagere, utviklingsteam og IT-sikkerhetseksperter er 
 Videre gjør systemovervåkning og varsling i sanntid det mulig å identifisere og håndtere trusler. Dette bidrar til kontinuerlig forbedring av sikkerheten. 
 
 ## Hva er DevOps? 
+
 DevOps er en tilnærming til programvareutvikling og IT-drift som fremmer samarbeid ved å slå sammen utvikling (Dev) og drift (Ops) i samme team. 
 Målet er å forbedre hastighet, effektivitet og kvalitet på leveranser av programvare ved å bryte ned siloene mellom programvareutvikling og -drift.
 

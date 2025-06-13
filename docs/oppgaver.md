@@ -24,7 +24,6 @@ I planleggingsfasen identifiseres sikkerhetskrav, risiko vurderes, og kost-nytte
 | <details><summary>Sikre finansiering for utviklingsfasene</summary> Allokere økonomiske midler til sikkerhetstiltak og aktiviteter gjennom alle utviklingsfaser, slik at nødvendige tiltak kan gjennomføres uten økonomiske hindringer.</details>               |    **H**    |    I     |            |          |                                                                                                                                                                   
 | <details><summary>Sikre tilstrekkelige ressurser</summary> Sikre tilstrekkelig bemanning og ressurser i alle faser av programvareutviklingen, slik at sikkerhetsarbeidet utføres effektivt og grundig.</details>                                                |             |  **H**   |     I      |    I     |                                                                                                                                           
 
-
 ---
 
 ## Programmere
@@ -42,7 +41,6 @@ Alle i utviklingsteamet har et ansvar for i fellesskap å sikre at det som progr
 | Kildekodekontroll                   |            |          | **H**    | U        |
 | Manuell kodegjennomgang             |            |          | **H**    | U        |
 | Enhetstester                        |            |          | **H**    | U        |
-
 
 ---
 
