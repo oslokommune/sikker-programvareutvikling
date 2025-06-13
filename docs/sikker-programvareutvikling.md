@@ -1,4 +1,4 @@
-# Sikker programvareutvikling i Oslo kommune
+# Sikker programvareutvikling
 
 Sikkerhet må være en integrert del av utvikling og drift for å beskytte brukere og data. 
 Veilederen bygger på prinsippene for innebygd personvern (GDPR art. 25) og informasjonssikkerhet (GDPR art. 32), 
