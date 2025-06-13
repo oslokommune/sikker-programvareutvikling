@@ -1,3 +1,7 @@
+---
+title: Sikker programvareutvikling i Oslo kommune
+---
+
 # Oppgaver i sikker programvareutvikling
 
 Dette kapitlet beskriver de ulike fasene i utviklings- og driftsprosessen, og hvilke oppgaver som bidrar til at informasjonssikkerhet er en integrert del av programvareutviklingen. 
