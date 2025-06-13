@@ -38,13 +38,13 @@ Alle i utviklingsteamet har et ansvar for i fellesskap å sikre at det som progr
 <div class="raci_table"></div>
 
 | Oppgave                             | Systemeier | Teamlead | Techlead | Utvikler |
-|-------------------------------------|------------|----------|----------|----------|
-| Kompetanse                          |            | **H**    | KU       | U        |
-| Tredjepartsbiblioteker og rammeverk |            |          | **H**    | U        |
-| Begrensede rettigheter              |            | **H**    | K        | I        |
-| Kildekodekontroll                   |            |          | **H**    | U        |
-| Manuell kodegjennomgang             |            |          | **H**    | U        |
-| Enhetstester                        |            |          | **H**    | U        |
+|-------------------------------------|:----------:|:--------:|:--------:|:--------:|
+| Kompetanse                          |            |  **H**   |    KU    |    U     |
+| Tredjepartsbiblioteker og rammeverk |            |          |  **H**   |    U     |
+| Begrensede rettigheter              |            |  **H**   |    K     |    I     |
+| Kildekodekontroll                   |            |          |  **H**   |    U     |
+| Manuell kodegjennomgang             |            |          |  **H**   |    U     |
+| Enhetstester                        |            |          |  **H**   |    U     |
 
 ---
 
@@ -55,12 +55,12 @@ I byggefasen omdannes kildekode til kjørbar og sikker programvare, der sårbarh
 <div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                                        | Systemeier | Teamlead | Techlead | Utvikler |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
-| <details><summary>Kompetanseheving i sikker utvikling</summary>Etablere kompetanse i å konfigurere automatiserte sikkerhetstester, sårbarhetsskanning og statisk kodeanalyse for å sikre korrekt bruk og tidlig håndtering av funn. </details> |            | **H**    | KU       | U        |
-| <details><summary>Konfigurere sikkerhetsverktøy</summary>Sikkerhetsverktøy konfigureres for automatiserte sikkerhetstester, sårbarhetsskanning og statisk kodeanalyse, slik at sårbarheter avdekkes tidlig. </details>                         |            |          | **H**    | U        |
-| <details><summary>Kjøre automatiserte sikkerhetstester</summary>Sikkerhetstester kjøres automatisk i bygg for å avdekke sårbarheter tidlig og sikre kontinuerlig verifisering av sikkerhetskrav. </details>                                    |            |          | **H**    | U        |
-| <details><summary>Loggføre automatiserte testresultater</summary>Loggføre og tilgjengeliggjøre resultater fra automatiserte sikkerhetstester for videre analyse og oppfølging.</details>                                                       |            |          | **H**    | U        |
-| <details><summary>Oppfølging av avvik</summary>Følge opp avvik funnet i analyser ved å iverksette nødvendige tiltak for å redusere risiko og forbedre sikkerheten.</details>                                                                   |            | **H**    | KU       | U        |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:--------:|:--------:|:--------:|
+| <details><summary>Kompetanseheving i sikker utvikling</summary>Etablere kompetanse i å konfigurere automatiserte sikkerhetstester, sårbarhetsskanning og statisk kodeanalyse for å sikre korrekt bruk og tidlig håndtering av funn. </details> |            |  **H**   |    KU    |    U     |
+| <details><summary>Konfigurere sikkerhetsverktøy</summary>Sikkerhetsverktøy konfigureres for automatiserte sikkerhetstester, sårbarhetsskanning og statisk kodeanalyse, slik at sårbarheter avdekkes tidlig. </details>                         |            |          |  **H**   |    U     |
+| <details><summary>Kjøre automatiserte sikkerhetstester</summary>Sikkerhetstester kjøres automatisk i bygg for å avdekke sårbarheter tidlig og sikre kontinuerlig verifisering av sikkerhetskrav. </details>                                    |            |          |  **H**   |    U     |
+| <details><summary>Loggføre automatiserte testresultater</summary>Loggføre og tilgjengeliggjøre resultater fra automatiserte sikkerhetstester for videre analyse og oppfølging.</details>                                                       |            |          |  **H**   |    U     |
+| <details><summary>Oppfølging av avvik</summary>Følge opp avvik funnet i analyser ved å iverksette nødvendige tiltak for å redusere risiko og forbedre sikkerheten.</details>                                                                   |            |  **H**   |    KU    |    U     |
 
 ---
 
@@ -71,12 +71,12 @@ I testfasen identifiseres og håndteres sikkerhetsrisikoer før programvaren rul
 <div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                     | Systemeier | Teamlead | Techlead | Utvikler |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
-| <details><summary>Kompetanseheving i sikkerhetstesting</summary>Teamet foretar løpende opplæring i testverktøy og testmetoder for å sikre korrekt gjennomføring og tolkning av sikkerhetstester.</details>  |            | **H**    | KU       | U        |
-| <details><summary>Kontinuerlig sikkerhetstesting</summary>Sikkerhetstesting gjøres som del av testprosessen, både for automatiserte og manuelle tester. </details>                                          |            | K        | **H**    | U        |
-| <details><summary>Vurdere ytterligere sikkerhetstester</summary>Ytterlig sikkerhetstester vurderes, inkludert penetrasjonstesting.</details>                                                                | I          | **H**    | K        | U        |
-| <details><summary>Dokumentasjon av testresultatene</summary>Resultatene fra sikkerhetstestene dokumenteres og gjennomgås.</details>                                                                         |            |          | **H**    | U        |
-| <details><summary>Oppfølging av testresultatene</summary>Risikovurdering oppdateres basert på testresultatene og nye risikoreduserende tiltak vurderes.</details>                                           |            | **H**    | U        | U        |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:--------:|:--------:|:--------:|
+| <details><summary>Kompetanseheving i sikkerhetstesting</summary>Teamet foretar løpende opplæring i testverktøy og testmetoder for å sikre korrekt gjennomføring og tolkning av sikkerhetstester.</details>  |            |  **H**   |    KU    |    U     |
+| <details><summary>Kontinuerlig sikkerhetstesting</summary>Sikkerhetstesting gjøres som del av testprosessen, både for automatiserte og manuelle tester. </details>                                          |            |    K     |  **H**   |    U     |
+| <details><summary>Vurdere ytterligere sikkerhetstester</summary>Ytterlig sikkerhetstester vurderes, inkludert penetrasjonstesting.</details>                                                                |     I      |  **H**   |    K     |    U     |
+| <details><summary>Dokumentasjon av testresultatene</summary>Resultatene fra sikkerhetstestene dokumenteres og gjennomgås.</details>                                                                         |            |          |  **H**   |    U     |
+| <details><summary>Oppfølging av testresultatene</summary>Risikovurdering oppdateres basert på testresultatene og nye risikoreduserende tiltak vurderes.</details>                                           |            |  **H**   |    U     |    U     |
 
 ---
 
@@ -87,11 +87,11 @@ I utrullingsfasen fremheves viktigheten av integrerte sikkerhetstiltak som signe
 <div class="raci_table"></div>
 
 | Oppgave        | Systemeier | Teamlead | Techlead | Utvikler |
-|----------------|------------|----------|----------|----------|
-| Rutiner        |            |          | **H**    | U        |
-| Automatisering |            | I        | **H**    | U        |
-| Verifikasjon   |            |          | **H**    | U        |
-| Dokumentasjon  |            | **H**    | U        | I        |
+|----------------|:----------:|:--------:|:--------:|:--------:|
+| Rutiner        |            |          |  **H**   |    U     |
+| Automatisering |            |    I     |  **H**   |    U     |
+| Verifikasjon   |            |          |  **H**   |    U     |
+| Dokumentasjon  |            |  **H**   |    U     |    I     |
 
 ---
 
@@ -102,13 +102,13 @@ I driftsfasen opprettholdes høy ytelse og sikkerhet mens systemene er i produks
 <div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                         | Systemeier | Teamlead | Techlead | Utvikler |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
-| <details><summary>Sikre tjenestekvalitet</summary>Sikre at forventet tjenestetilgjengelighet og -ytelse er i tråd med avtaler og krav (SLA), slik at eventuelle avvik raskt kan oppdages og håndteres. </details>               | K          | **H**    | U        | U        |
-| <details><summary>Revidere og justere tilganger</summary>Gjennomgå og justere bruker- og systemtilganger jevnlig, slik at tilgangsstyring alltid samsvarer med gjeldende retningslinjer. </details>                             |            | **H**    | KU       | U        |
-| <details><summary>Håndtere endringer i produksjonsmiljø</summary>Gjennomføre, dokumentere og loggføre endringer systematisk, slik at endringshistorikk og sikker drift ivaretas. </details>                                     |            | I        | **H**    | U        |
-| <details><summary>Automatiserte sikkerhetskopiering og gjenoppretting</summary>Automatisere sikkerhetskopiering, samt jevnlig teste og dokumentere gjenoppretting for å sikre tilgjengelighet og integritet av data. </details> |            |          | **H**    | U        |
-| <details><summary>Håndtere sikkerhetsoppdateringer</summary>Identifisere, gjennomføre og kontrollere sikkerhetsoppdateringer i henhold til etablerte rutiner for å beskytte systemet mot sårbarheter. </details>                |            |          | **H**    | U        |
-| <details><summary>Sårbarhetsanalyse og validering av tiltak</summary>Driftssystemet er jevnlig analysert for nye sårbarheter. Sikkerhetstiltakene er testet og validert for å sikre at de fungerer som forutsatt. </details>    |            | K        | **H**    | U        |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:--------:|:--------:|:--------:|
+| <details><summary>Sikre tjenestekvalitet</summary>Sikre at forventet tjenestetilgjengelighet og -ytelse er i tråd med avtaler og krav (SLA), slik at eventuelle avvik raskt kan oppdages og håndteres. </details>               |     K      |  **H**   |    U     |    U     |
+| <details><summary>Revidere og justere tilganger</summary>Gjennomgå og justere bruker- og systemtilganger jevnlig, slik at tilgangsstyring alltid samsvarer med gjeldende retningslinjer. </details>                             |            |  **H**   |    KU    |    U     |
+| <details><summary>Håndtere endringer i produksjonsmiljø</summary>Gjennomføre, dokumentere og loggføre endringer systematisk, slik at endringshistorikk og sikker drift ivaretas. </details>                                     |            |    I     |  **H**   |    U     |
+| <details><summary>Automatiserte sikkerhetskopiering og gjenoppretting</summary>Automatisere sikkerhetskopiering, samt jevnlig teste og dokumentere gjenoppretting for å sikre tilgjengelighet og integritet av data. </details> |            |          |  **H**   |    U     |
+| <details><summary>Håndtere sikkerhetsoppdateringer</summary>Identifisere, gjennomføre og kontrollere sikkerhetsoppdateringer i henhold til etablerte rutiner for å beskytte systemet mot sårbarheter. </details>                |            |          |  **H**   |    U     |
+| <details><summary>Sårbarhetsanalyse og validering av tiltak</summary>Driftssystemet er jevnlig analysert for nye sårbarheter. Sikkerhetstiltakene er testet og validert for å sikre at de fungerer som forutsatt. </details>    |            |    K     |  **H**   |    U     |
 
 ---
 
@@ -119,14 +119,14 @@ I systemovervåknings- og hendelseshåndteringsfasen sikres kontinuerlig beskytt
 <div class="raci_table"></div>
 
 | Oppgave      | Systemeier | Teamlead | Techlead | Utvikler |
-|--------------|------------|----------|----------|----------|
-| Kompetanse   |            | **H**    | KU       | U        |
-| Planverk     | I          | **H**    | U        | I        |
-| Verktøy      |            | I        | **H**    | U        |
-| Eskalering   | K          | **H**    | I        |          |
-| Informasjon  | **H**      | U        | I        |          |
-| Logging      |            |          | **H**    | U        |
-| Evaluering   | I          | **H**    | U        | I        |
+|--------------|:----------:|:--------:|:--------:|:--------:|
+| Kompetanse   |            |  **H**   |    KU    |    U     |
+| Planverk     |     I      |  **H**   |    U     |    I     |
+| Verktøy      |            |    I     |  **H**   |    U     |
+| Eskalering   |     K      |  **H**   |    I     |          |
+| Informasjon  |   **H**    |    U     |    I     |          |
+| Logging      |            |          |  **H**   |    U     |
+| Evaluering   |     I      |  **H**   |    U     |    I     |
 
 ---
 
@@ -137,8 +137,8 @@ I avviklingsfasen sikres det at programvaren fjernes fra drift på en sikker og 
 <div class="raci_table"></div>
 
 | Oppgave                                                                                                                                                                                                                                     | Systemeier | Teamlead | Techlead | Utvikler |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|----------|----------|----------|
-| <details><summary>Foreta beslutning om avvikling </summary>Organisatoriske og tekniske avhengigheter og konsekvenser dokumenteres og vurderes. Avvikling risikovurderes, besluttes og planlegges. </details>                                | K          | **H**    | I        | I        |
-| <details><summary>Arkivering og dataoverføring</summary>Data som skal bevares overføres eller arkiveres iht. regulatoriske krav og beslutninger. </details>                                                                                 | K          | **H**    | U        | U        |
-| <details><summary>Sletting og teknisk sanering</summary>Teknisk sanering av database, programvare, servere, nettverksåpninger osv. utføres og sensitive data slettes. </details>                                                            | I          | K        | **H**    | U        |
-| <details><summary>Håndtering og fjerning av tilganger</summary>Alle fysiske og digitale tilganger som var nødvendig for drift av programvaren, inkludert til eksterne API-er, servere, databaser, nøkler og sertifikater fjernes.</details> | I          | K        | **H**    | U        |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:--------:|:--------:|:--------:|
+| <details><summary>Foreta beslutning om avvikling </summary>Organisatoriske og tekniske avhengigheter og konsekvenser dokumenteres og vurderes. Avvikling risikovurderes, besluttes og planlegges. </details>                                |     K      |  **H**   |    I     |    I     |
+| <details><summary>Arkivering og dataoverføring</summary>Data som skal bevares overføres eller arkiveres iht. regulatoriske krav og beslutninger. </details>                                                                                 |     K      |  **H**   |    U     |    U     |
+| <details><summary>Sletting og teknisk sanering</summary>Teknisk sanering av database, programvare, servere, nettverksåpninger osv. utføres og sensitive data slettes. </details>                                                            |     I      |    K     |  **H**   |    U     |
+| <details><summary>Håndtering og fjerning av tilganger</summary>Alle fysiske og digitale tilganger som var nødvendig for drift av programvaren, inkludert til eksterne API-er, servere, databaser, nøkler og sertifikater fjernes.</details> |     I      |    K     |  **H**   |    U     |
