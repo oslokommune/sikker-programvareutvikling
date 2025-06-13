@@ -1,12 +1,20 @@
+---
+title: Sikker programvareutvikling i Oslo kommune
+---
+
+# Om temaveilederen
+
 ## Formål med temaveilederen 
+
 Formålet med denne temaveilederen er å gi veiledning til sikker programvareutvikling. 
 Veilederen beskriver de ulike fasene i utviklingsprosessen med oppgaver som sørger for et forsvarlig informasjonssikkerhetsnivå. 
 Oppgavene er fordelt på rollene: systemeier, teamleder, techlead og utvikler. 
 Som Figur 1 over viser, fungerer veilederen også som en tolk som viser sammenhengen mellom regelverket og det operative nivået i programvareutvikling. 
 
-![veilederens-funksjon](/assets/images/veilederens-funksjon.png)
+![veilederens-funksjon](./assets/images/veilederens-funksjon.png)
 
 ## Definisjoner av Hovedansvarlig, Utførende, Konsulteres og Informeres (HUKI) 
+
 For å sikre at alle oppgaver har de rollene som er nødvendig og en klar ansvarsfordeling, er det satt opp en HUKI-matrise for oppgavene i hver fase. 
 I **HUKI**-matrisene brukes bokstavene **H**(ovedansvarlig), **U**(tførende), **K**(onsulteres) og **I**(nformeres).
 
