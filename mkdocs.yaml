@@ -5,8 +5,8 @@ nav:
   - Om temaveilederen: om-temaveilederen.md
   - Sikker programvareutvikling: sikker-programvareutvikling.md
   - Oppgaver: oppgaver.md
-  - Begrepsoversikt: begrepsoversikt.md
   - Etterlevelse: etterlevelse.md
+  - Begrepsoversikt: begrepsoversikt.md
 
 theme:
   name: material
