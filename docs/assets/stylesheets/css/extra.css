@@ -229,6 +229,7 @@ div.raci_table + .md-typeset__scrollwrap .md-typeset__table table thead tr th:fi
 .md-typeset summary:last-child {
   background-color: transparent;
 }
+
 .md-typeset details, .md-typeset details:focus-within {
   box-shadow: none;
 }
@@ -248,5 +249,5 @@ div.raci_table + .md-typeset__scrollwrap .md-typeset__table table thead tr th:fi
   top: 0;
 }
 [dir=ltr] .md-typeset summary:after {
-  right: 0;
+  right: -0rem;
 }

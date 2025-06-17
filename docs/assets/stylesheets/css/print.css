@@ -1,0 +1,78 @@
+/*!* Print styles for full-content PDF export in Material for MkDocs *!*/
+
+@media print {
+
+    /* Hide navigation and peripheral UI */
+    .md-sidebar, .md-footer, nav, aside {
+        display: none !important;
+    }
+
+    /* Let main content flow freely */
+    html, body, .md-main__inner, .md-content, .md-content__inner {
+        width: auto !important;
+        height: auto !important;
+        overflow: visible !important;
+        display: block !important;
+    }
+
+    /* Expand details elements and hide disclosure icons */
+    details, summary { display: block !important; }
+    [dir=ltr] .md-typeset summary:after { display: none; }
+
+    /* RACI tables — generic selectors for all 3 generated table variants */
+    div.raci_table + table,
+    div.raci_table + .md-typeset__scrollwrap table,
+    div.raci_table + .md-typeset__table table {
+        width: 100% !important;
+        table-layout: fixed !important;
+    }
+
+    /* Prevent row splitting across pages */
+    div.raci_table + table tr,
+    div.raci_table + .md-typeset__scrollwrap table tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    /* Widen first column for task description */
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) :is(th, td):first-child {
+        width: 70% !important;
+        max-width: 52vw !important;
+        word-break: break-word;
+    }
+
+    /* Abbreviate role headers (columns 2–5) */
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(n+2):nth-child(-n+5) {
+        color: transparent !important;      /* hide original text */
+        text-align: center;
+        vertical-align: middle;
+        font-size: 0 !important;
+    }
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(2)::after { content: "S";  }
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(3)::after { content: "Te"; }
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(4)::after { content: "Tc"; }
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(5)::after { content: "U";  }
+
+    :is(div.raci_table + table,
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(n+2):nth-child(-n+5)::after {
+        font: 700 10pt "Oslo Sans", Arial;
+        color: #000;
+        white-space: nowrap;
+    }
+
+    @page {
+        size: A4;
+        margin: 20mm;
+
+        @bottom-right {
+            content: "Side " counter(page) " / " counter(pages);
+            font: 9pt "Oslo Sans", Arial, sans-serif;
+        }
+    }
+}
