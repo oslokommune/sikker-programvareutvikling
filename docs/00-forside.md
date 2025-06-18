@@ -1,8 +1,15 @@
----
-title: ""          # tom tittel – unngår duplikat i PDF-innholdsfort.
-hide:
-  - navigation      # Material: skjul fra sidemenyen
-  - toc             # ingen lokal TOC på forsiden
----
-![forside](./assets/images/Forside%20-%20temaveileder%20-%20sikker%20utvikling.png)
-
+<div class="cover-wrapper">
+  <img src="../assets/images/forside-sikker-programvareutvikling.png" alt="cover">
+</div>
+<style>
+    @media print {
+        @page { margin: 0; }
+        h1 { display: none; }
+        .cover-wrapper img {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 199mm !important;
+            height: 282mm !important;
+        }
+    }
+</style>

@@ -1,6 +1,13 @@
 /*!* Print styles for full-content PDF export in Material for MkDocs *!*/
 
+/* Hide forside from navigation */
+@media screen {
+    .md-nav__list > li:first-child { display: none; }
+
+}
+
 @media print {
+
 
     /* Hide navigation and peripheral UI */
     .md-sidebar, .md-footer, nav, aside {
@@ -51,28 +58,28 @@
         font-size: 0 !important;
     }
     :is(div.raci_table + table,
-      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(2)::after { content: "S";  }
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(2)::after { content: "Systemeier";  }
     :is(div.raci_table + table,
-      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(3)::after { content: "Te"; }
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(3)::after { content: "Teamlead"; }
     :is(div.raci_table + table,
-      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(4)::after { content: "Tc"; }
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(4)::after { content: "Techlead"; }
     :is(div.raci_table + table,
-      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(5)::after { content: "U";  }
+      div.raci_table + .md-typeset__scrollwrap table) th:nth-child(5)::after { content: "Utvikler";  }
 
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(n+2):nth-child(-n+5)::after {
-        font: 700 10pt "Oslo Sans", Arial;
+        font: 700 5pt "Oslo Sans", Arial;
         color: #000;
         white-space: nowrap;
     }
 
-    @page {
-        size: A4;
-        margin: 20mm;
+    /*@page {*/
+    /*    size: A4;*/
+    /*    margin: 20mm;*/
 
-        @bottom-right {
-            content: "Side " counter(page) " / " counter(pages);
-            font: 9pt "Oslo Sans", Arial, sans-serif;
-        }
-    }
+    /*    @bottom-right {*/
+    /*        content: "Side " counter(page) " / " counter(pages);*/
+    /*        font: 9pt "Oslo Sans", Arial, sans-serif;*/
+    /*    }*/
+    /*}*/
 }

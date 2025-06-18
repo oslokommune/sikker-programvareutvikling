@@ -1,7 +1,7 @@
 site_name: Sikker programvareutvikling i Oslo kommune
 
 nav:
-  - Forside: 00-forside.md
+  - 00-forside.md
   - Hjem: index.md
   - Om temaveilederen: om-temaveilederen.md
   - Sikker programvareutvikling: sikker-programvareutvikling.md
@@ -37,7 +37,8 @@ plugins:
   - pdf-export:
         enabled: true
         combined: true
-        media_type: print
+        media_type: print'
+
 #  - print-site:
 #      add_cover: true
 #      cover_title: "Temaveileder for sikker programvareutvikling"
