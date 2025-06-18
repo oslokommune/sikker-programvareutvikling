@@ -1,6 +1,7 @@
 site_name: Sikker programvareutvikling i Oslo kommune
 
 nav:
+  - 00-forside.md
   - Hjem: index.md
   - Om temaveilederen: om-temaveilederen.md
   - Sikker programvareutvikling: sikker-programvareutvikling.md
@@ -27,11 +28,16 @@ extra:
 
 extra_css:
   - assets/stylesheets/css/extra.css
+  - assets/stylesheets/css/print.css
 
 plugins:
   - search:
       lang:
         - 'no'
+  - pdf-export:
+        enabled: true
+        combined: true
+        media_type: print'
 
 markdown_extensions:
   - tables
