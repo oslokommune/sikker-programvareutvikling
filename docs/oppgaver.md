@@ -37,14 +37,14 @@ Alle i utviklingsteamet har et ansvar for i fellesskap å sikre at det som progr
 
 <div class="raci_table"></div>
 
-| Oppgave                             | Systemeier | Teamlead | Techlead | Utvikler |
-|-------------------------------------|:----------:|:--------:|:--------:|:--------:|
-| Kompetanse                          |            |  **H**   |    KU    |    U     |
-| Tredjepartsbiblioteker og rammeverk |            |          |  **H**   |    U     |
-| Begrensede rettigheter              |            |  **H**   |    K     |    I     |
-| Kildekodekontroll                   |            |          |  **H**   |    U     |
-| Manuell kodegjennomgang             |            |          |  **H**   |    U     |
-| Enhetstester                        |            |          |  **H**   |    U     |
+| Oppgave                                       | <img src="../assets/images/systemeier.png" width="30px" height="30px">Systemeier | <img src="../assets/images/teamlead.png" width="30px" height="30px">Teamlead | <img src="../assets/images/techlead.png" width="30px" height="30px">Techlead | <img src="../assets/images/utvikler.png" width="30px" height="30px">Utvikler |
+|-----------------------------------------------|:--------------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|
+| Kompetanse                                    |                                                                                  |                                   **H**                                      |                                    KU                                        |                                    U                                         |
+| Tredjepartsbiblioteker og rammeverk           |                                                                                  |                                                                              |                                    **H**                                     |                                      U                                       |
+| Begrensede rettigheter                        |                                                                                  |                                    **H**                                     |                                      K                                       |                                      I                                       |
+| Kildekodekontroll                             |                                                                                  |                                                                              |                                    **H**                                     |                                      U                                       |
+| Manuell kodegjennomgang                       |                                                                                  |                                                                              |                                    **H**                                     |                                      U                                       |
+| Enhetstester                                  |                                                                                  |                                                                              |                                    **H**                                     |                                      U                                       |
 
 ---
 

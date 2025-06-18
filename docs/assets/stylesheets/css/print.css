@@ -1,14 +1,11 @@
-/*!* Print styles for full-content PDF export in Material for MkDocs *!*/
-
 /* Hide forside from navigation */
 @media screen {
     .md-nav__list > li:first-child { display: none; }
 
 }
 
+/*!* Print styles for full-content PDF export in Material for MkDocs *!*/
 @media print {
-
-
     /* Hide navigation and peripheral UI */
     .md-sidebar, .md-footer, nav, aside {
         display: none !important;
@@ -34,13 +31,6 @@
         table-layout: fixed !important;
     }
 
-    /* Prevent row splitting across pages */
-    div.raci_table + table tr,
-    div.raci_table + .md-typeset__scrollwrap table tr {
-        break-inside: avoid;
-        page-break-inside: avoid;
-    }
-
     /* Widen first column for task description */
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) :is(th, td):first-child {
@@ -57,12 +47,10 @@
         vertical-align: middle;
         font-size: 0 !important;
     }
-
     div.raci_table + table img {
         width: 15px !important;
         height: 15px !important;
     }
-
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(2)::after { content: "Systemeier";  }
     :is(div.raci_table + table,
@@ -71,21 +59,10 @@
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(4)::after { content: "Techlead"; }
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(5)::after { content: "Utvikler";  }
-
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(n+2):nth-child(-n+5)::after {
         font: 700 5pt "Oslo Sans", Arial;
         color: #000;
         white-space: nowrap;
     }
-
-    /*@page {*/
-    /*    size: A4;*/
-    /*    margin: 20mm;*/
-
-    /*    @bottom-right {*/
-    /*        content: "Side " counter(page) " / " counter(pages);*/
-    /*        font: 9pt "Oslo Sans", Arial, sans-serif;*/
-    /*    }*/
-    /*}*/
 }
