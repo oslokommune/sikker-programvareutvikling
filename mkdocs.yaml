@@ -39,15 +39,6 @@ plugins:
         combined: true
         media_type: print'
 
-#  - print-site:
-#      add_cover: true
-#      cover_title: "Temaveileder for sikker programvareutvikling"
-#      cover_subtitle: "Oslo kommune – 2025-utgave"
-#      toc: true           # genererer TOC-side
-#      toc_title: "Innholdsfortegnelse"
-#      toc_level: 2        # h1 + h2
-
-
 markdown_extensions:
   - tables
   - abbr

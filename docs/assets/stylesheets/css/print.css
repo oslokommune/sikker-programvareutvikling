@@ -57,6 +57,12 @@
         vertical-align: middle;
         font-size: 0 !important;
     }
+
+    div.raci_table + table img {
+        width: 15px !important;
+        height: 15px !important;
+    }
+
     :is(div.raci_table + table,
       div.raci_table + .md-typeset__scrollwrap table) th:nth-child(2)::after { content: "Systemeier";  }
     :is(div.raci_table + table,
