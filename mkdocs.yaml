@@ -35,9 +35,10 @@ plugins:
       lang:
         - 'no'
   - pdf-export:
-        enabled: true
-        combined: true
-        media_type: print'
+      enabled: true
+      combined: true
+      media_type: print
+      combined_output_path: "temaveileder-for-sikker-programvareutvikling.pdf"
 
 markdown_extensions:
   - tables
