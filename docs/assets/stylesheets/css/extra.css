@@ -212,6 +212,9 @@ h3, .liten-overskrift { font-size: 1.1em; }
 div.raci_table + .md-typeset__scrollwrap .md-typeset__table {
   width: 100%;
 }
+div.raci_table + .md-typeset__scrollwrap .md-typeset__table table thead tr {
+  background-color: #f2f2f2;
+}
 div.raci_table + .md-typeset__scrollwrap .md-typeset__table table thead tr th:first-child {
   width: 100%;
 }
