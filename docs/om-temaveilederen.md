@@ -9,7 +9,7 @@ title: Sikker programvareutvikling i Oslo kommune
 Formålet med denne temaveilederen er å gi veiledning til sikker programvareutvikling. 
 Veilederen beskriver de ulike fasene i utviklingsprosessen med oppgaver som sørger for et forsvarlig informasjonssikkerhetsnivå. 
 Oppgavene er fordelt på rollene: systemeier, teamleder, techlead og utvikler. 
-Som Figur 1 over viser, fungerer veilederen også som en tolk som viser sammenhengen mellom regelverket og det operative nivået i programvareutvikling. 
+Som Figuren viser, fungerer veilederen også som en tolk som viser sammenhengen mellom regelverket og det operative nivået i programvareutvikling.
 
 ![veilederens-funksjon](./assets/images/veilederens-funksjon.png)
 
