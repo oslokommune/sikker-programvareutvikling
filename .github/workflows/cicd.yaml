@@ -3,6 +3,11 @@ name: Build and Deploy MkDocs
 on:
   push:
     branches: [main]
+    paths: # Starts build and push on these changes
+      - '.github/workflows/**'
+      - 'docs/**'
+      - 'mkdocs.yaml'
+      - 'requirements.txt'
 
 permissions:
   contents: read
