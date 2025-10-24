@@ -1,10 +1,9 @@
 # Temaveileder for sikker programvareutvikling
 
-Siden er foreløpig beskyttet, og man vil derfor se en redirect fra sidens adresse:
+Finne samme temaveileder på [Intranett her](https://felles.intranett.oslo.kommune.no/informasjonssikkerhet-og-personvern/informasjonssikkerhet/rammeverk-for-informasjonssikkerhet/temaveiledere/)
 
+Nettsiden for temaveilederen er tilgjengelig på følgende adresse:
 http://oslokommune.github.io/sikker-programvareutvikling/
-
-Dette vil endre seg når vi gjør siden eksternt tilgjengelig. 
 
 ## GitHub Pages og Material for MkDocs
 
