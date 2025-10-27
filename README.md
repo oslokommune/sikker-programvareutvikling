@@ -5,28 +5,28 @@ Finne samme temaveileder på [Intranett her](https://felles.intranett.oslo.kommu
 Nettsiden for temaveilederen er tilgjengelig på følgende adresse:
 http://oslokommune.github.io/sikker-programvareutvikling/
 
-## GitHub Pages og Material for MkDocs
-
-Siden bruker GitHub Page med [Material for mkdocs](https://squidfunk.github.io/mkdocs-material/).
-
-## Teste siden lokalt
+### Teste siden lokalt
 
 Start opp siden lokalt:
 
-    mkdocs serve
+    make serve
 
 Finn siden på følgende adresse:
 
 http://127.0.0.1:8000/
 
-## Oppsett på lokal maskin
 
-### Installer med `brew`
+### Oppsett på lokal maskin
 
-    brew install mkdocs-material
+**krav til lokal utvikling**
 
-### Installer med `pip`
+* Python 3 installert på systemet
+* make (valgfritt men anbefalt)
 
-https://squidfunk.github.io/mkdocs-material/getting-started/
+### Teknologier
 
-    pip install mkdocs-material
+[MkDocs](https://www.mkdocs.org/)
+
+[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+
+[mkdocs-pdf-export-plugin](https://pypi.org/project/mkdocs-pdf-export-plugin/)

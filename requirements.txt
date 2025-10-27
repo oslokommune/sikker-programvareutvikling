@@ -1,1 +1,5 @@
+mkdocs>=1.5
+mkdocs-material>=9.6.22
 mkdocs-pdf-export-plugin==0.5.8
+weasyprint>=66
+tinycss2>=1.4.0
