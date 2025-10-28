@@ -7,6 +7,7 @@ nav:
   - Oppgaver: oppgaver.md
   - Etterlevelse: etterlevelse.md
   - Begrepsoversikt: begrepsoversikt.md
+  - PDF: pdf-temaveileder.md
 
 theme:
   name: material
@@ -25,7 +26,7 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/oslokommune/sikker-programvareutvikling
     - icon: fontawesome/solid/file-pdf
-      link: https://felles.intranett.oslo.kommune.no/informasjonssikkerhet-og-personvern/informasjonssikkerhet/rammeverk-for-informasjonssikkerhet/temaveiledere/
+      link: /pdf-temaveileder/
 
 extra_css:
   - assets/stylesheets/css/extra.css
