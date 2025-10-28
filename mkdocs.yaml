@@ -1,7 +1,6 @@
 site_name: Sikker programvareutvikling i Oslo kommune
 
 nav:
-  - 00-forside.md
   - Hjem: index.md
   - Om temaveilederen: om-temaveilederen.md
   - Sikker programvareutvikling: sikker-programvareutvikling.md
@@ -25,20 +24,16 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/oslokommune/sikker-programvareutvikling
+    - icon: fontawesome/solid/file-pdf
+      link: https://felles.intranett.oslo.kommune.no/informasjonssikkerhet-og-personvern/informasjonssikkerhet/rammeverk-for-informasjonssikkerhet/temaveiledere/
 
 extra_css:
   - assets/stylesheets/css/extra.css
-  - assets/stylesheets/css/print.css
 
 plugins:
   - search:
       lang:
         - 'no'
-  - pdf-export:
-      enabled: true
-      combined: true
-      media_type: print
-      combined_output_path: "temaveileder-for-sikker-programvareutvikling.pdf"
 
 markdown_extensions:
   - tables
