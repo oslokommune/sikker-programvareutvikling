@@ -1,7 +1,5 @@
 # Temaveileder for sikker programvareutvikling
 
-Finne samme temaveileder på [Intranett her](https://felles.intranett.oslo.kommune.no/informasjonssikkerhet-og-personvern/informasjonssikkerhet/rammeverk-for-informasjonssikkerhet/temaveiledere/)
-
 Nettsiden for temaveilederen er tilgjengelig på følgende adresse:
 http://oslokommune.github.io/sikker-programvareutvikling/
 
