@@ -13,9 +13,7 @@ Start opp siden lokalt:
 
     mkdocs serve
 
-Finn siden på følgende adresse:
-
-http://127.0.0.1:8000/
+Finn siden på følgende adresse: http://127.0.0.1:8000/
 
 ## Oppsett på lokal maskin
 
